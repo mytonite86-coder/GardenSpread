@@ -62,6 +62,51 @@
   .brochure a:hover {
     background: #73161b;
   }
+  .founders {
+    margin-top: 44px;
+    padding: 28px 20px 8px;
+    border-top: 2px solid #8f1d22;
+  }
+  .founders h2 {
+    color: #8f1d22;
+    margin: 0 0 10px;
+    font-size: 1.7em;
+  }
+  .founders p {
+    max-width: 620px;
+    margin: 0 auto 16px;
+    line-height: 1.5;
+  }
+  .founders form {
+    margin: 18px 0 10px;
+  }
+  .founders input[type="text"],
+  .founders input[type="email"] {
+    padding: 11px 12px;
+    font-size: 1em;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    margin: 4px;
+    width: 240px;
+    max-width: 90%;
+  }
+  .founders button {
+    padding: 12px 26px;
+    background: #8f1d22;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.05em;
+    cursor: pointer;
+    margin: 4px;
+  }
+  .founders button:hover {
+    background: #73161b;
+  }
+  .founders .fineprint {
+    font-size: 0.85em;
+    color: #666;
+  }
 </style>
 </head>
 <body>
@@ -81,6 +126,20 @@
     <p class="brochure">
       <a href="Garden-Spread-Brochure-2026-12-05.pdf" download>Download the one-page brochure (PDF)</a>
     </p>
+    <section class="founders" id="founders">
+      <h2>Would you buy one?</h2>
+      <p>The first production run is in planning. If you would buy a Garden Spread when the first batch opens, leave your email and join the <strong>Founders List</strong>. Founders get first shot at the first batch — and founders' pricing on it — before it opens to the public.</p>
+      <p>No money down. No obligation. Just a hand raised, so we can size the first run right.</p>
+      <form action="https://formsubmit.co/skaldandkreepyproductions@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Garden Spread Founders List — new signup">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="text" name="name" placeholder="Name (optional)">
+        <input type="email" name="email" placeholder="Your email" required>
+        <button type="submit">Join the Founders List</button>
+      </form>
+      <p class="fineprint">Your email goes only to the Founders List. We will write when the first batch opens — no spam, and we never sell addresses.</p>
+    </section>
   </main>
 </body>
 </html>
