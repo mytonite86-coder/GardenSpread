@@ -4,6 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Garden Spread</title>
+<!-- Google Analytics (same property as the S&K store) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2XWHE0WYTS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2XWHE0WYTS');
+</script>
 <style>
   body {
     font-family: Georgia, 'Times New Roman', serif;
@@ -140,7 +148,7 @@
       <figcaption>Garden Spread — floor doors open.</figcaption>
     </figure>
     <p class="brochure">
-      <a href="Garden-Spread-Brochure-2026-12-05.pdf" download>Download the one-page brochure (PDF)</a>
+      <a href="Garden-Spread-Brochure-2026-12-05.pdf" download onclick="gtag('event','brochure_download',{event_category:'engagement',event_label:'Garden Spread Brochure'});">Download the one-page brochure (PDF)</a>
     </p>
     <section class="founders" id="founders">
       <h2>Would you buy one?</h2>
